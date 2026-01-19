@@ -68,6 +68,8 @@ public class Principal extends JFrame implements ActionListener{
 	    	    	 System.exit(0);    	   
 	    	     }
 	    }
+	
+	
 
 	public static void main(String[] args) {
 		 new Principal();

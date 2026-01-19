@@ -73,3 +73,5 @@ public static void verempleados() {
 	}//fin ver empleados
 }//fin de la clase
 
+
+
